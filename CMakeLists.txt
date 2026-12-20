@@ -194,16 +194,16 @@ add_subdirectory(operating_system-posix/acme_windowing_x11)
 #add_subdirectory(operating_system-posix/windowing_system_xcb)
 add_subdirectory(operating_system-posix/acme_windowing_xcb)
 
-if(CA2_NATIVE_WAYLAND)
-
-    # Standalone backend, independent of toolkit windowing.
-    add_subdirectory(operating_system-linux/operating_ambient_wayland)
-    add_subdirectory(operating_system-posix/acme_windowing_wayland)
-    if(NOT TARGET windowing_wayland)
-       add_subdirectory(operating_system-posix/windowing_wayland)
-    endif()
-
-endif()
+#if(CA2_NATIVE_WAYLAND)
+#
+#    # Standalone backend, independent of toolkit windowing.
+#    add_subdirectory(operating_system-linux/operating_ambient_wayland)
+#    add_subdirectory(operating_system-posix/acme_windowing_wayland)
+#    if(NOT TARGET windowing_wayland)
+#       add_subdirectory(operating_system-posix/windowing_wayland)
+#    endif()
+#
+#endif()
 
 
 
