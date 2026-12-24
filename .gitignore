@@ -30,3 +30,4 @@ deployment.rc
 CMakeCache.txt
 Makefile
 *.a
+/storage-linux/
